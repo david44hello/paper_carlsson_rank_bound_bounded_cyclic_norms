@@ -1,0 +1,27 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "CarlssonChow.univ_fact_schmidt_rank",
+    "CarlssonChow.univ_fact_Q_irreducible",
+    "CarlssonChow.univ_fact_P_irreducible",
+    "CarlssonChow.univ_fact_regular_codim",
+    "CarlssonChow.univ_fact_graded_ufd_and_ci",
+    "CarlssonChow.zero_inter_coords",
+    "CarlssonChow.zero_inter",
+    "CarlssonChow.serre_height_formula",
+    "CarlssonChow.proj_span",
+    "CarlssonChow.sing_codim",
+    "CarlssonChow.sing_codim_baseChange",
+    "CarlssonChow.sing_codim_subspace",
+    "CarlssonChow.sing_codim_universalPolyQ",
+    "CarlssonChow.pdiv_sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
